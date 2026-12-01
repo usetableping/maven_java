@@ -5,5 +5,6 @@ public class Main {
         System.out.println("Hello world!");
         System.out.println("Hello world1!");
         System.out.println("新建分支内容");
+        System.out.println("新建分支内容2");
     }
 }
